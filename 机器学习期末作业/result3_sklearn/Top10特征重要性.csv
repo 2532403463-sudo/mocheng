@@ -1,0 +1,11 @@
+特征名称,重要性
+x3_distance_to_the_nearest_mrt_station,0.25288666741824717
+log_distance_to_mrt,0.24527001594173592
+x2_house_age,0.10616902213502184
+distance_to_center,0.08606519621264112
+age_times_distance,0.08268548139153786
+x6_longitude,0.04958084045319327
+stores_per_age,0.04366843459150419
+x5_latitude,0.036595955489550185
+x1_transaction_date,0.03546546956101457
+distance_category_远,0.020245217961709246
